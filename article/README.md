@@ -1,6 +1,6 @@
 # Code and results for "Matching Speech Models to ADRD Subtypes: An Exploratory Benchmark"
 
-This folder holds the code that produced every result reported in the article (*Information*, MDPI, 2026), together with the result files. It replaces the earlier code in the top-level folders of this repository, which belongs to the version of this work presented at ICIBM 2026.
+This folder holds the code that produced every result reported in the article ([*Information* **2026**, *17*, 1222](https://doi.org/10.3390/info17121222)), together with the result files. It replaces the earlier code in the top-level folders of this repository, which belongs to the version of this work presented at ICIBM 2026.
 
 ## Contents
 
